@@ -54,6 +54,30 @@ In order to ensure that the Laravel community is welcoming to all, please review
 
 If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
 
-## License
+## Objectives
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+-Successfully downloaded Composer
+-Fixed the issue with Xampp not starting Mysql
+-Downloaded laravel
+-created a basic laravel project
+-pushed the project to Github
+
+## Development Environment
+- Windows 11
+- PHP 8.2.12
+- Laravel Installer 5.31.0
+- Composer Version 2.10.2
+- git version 2.45.1.windows.1
+- Mysql Ver 8.0.44
+- Vscode 1.131.0
+
+
+## Problems Encountered
+
+- Xampp was not working
+- Composer was having trouble to be installed because of the certificate
+- -php artisan serve was not being open
+
+## Solution
+
+-
