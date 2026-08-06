@@ -26,6 +26,36 @@ The purpose of this project is to gain practical experience in developing a web 
 - Mysql Ver 8.0.44
 - Vscode 1.131.0
 
+## Project Structure
+
+app/
+-Contains the application's core logic, controllers, models, middleware, and other important classes.
+
+routes/
+-Stores the application's route definitions, such as web and API routes.
+
+resources/
+-Contains Blade templates, CSS, JavaScript, and other frontend resources.
+
+public/
+-Contains publicly accessible files, including the application's entry point (index.php), images, CSS, and JavaScript.
+
+config/
+-Contains configuration files that control how Laravel behaves.
+
+database/
+-Contains database migrations, seeders, and factories used to manage the application's database.
+
+## Problems Encountered
+-Composer was not recognized as a command.
+-The artisan file could not be opened because the command was executed outside the Laravel project directory.
+-Errors occurred because project dependencies were not installed correctly.
+
+##Solution
+-Installed Composer properly and verified the installation using the command "composer -V"
+-Opened Command Prompt inside the Laravel project folder before executing
+-Installed all required dependencies using "composer install"
+
 ## Reflection
 
 - During this activity, I learned the fundamentals of Laravel and how it simplifies web application development using the Model-View-Controller (MVC) architecture. I became familiar with creating and organizing project files, using Composer to install dependencies, configuring the environment through the `.env` file, running the Laravel development server with Artisan, and understanding the importance of routing and project structure. I also learned how Laravel provides built-in features that make development faster and more organized, such as routing, database migrations, and templating.
